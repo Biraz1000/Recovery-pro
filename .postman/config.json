@@ -1,0 +1,15 @@
+{
+  "workspace": {
+    "id": "d3cc320e-c76e-4c21-83e3-8d977776b148"
+  },
+  "entities": {
+    "collections": [
+      "../postman/collections/My Collection_50969487-3161ae84-e4e9-4337-a530-47e43d6a2069.postman_collection.json",
+      "../postman/collections/DataImpulse reseller API_50969487-e9dd7d1f-d554-494f-9c02-e44a96683833.postman_collection.json"
+    ],
+    "environments": [],
+    "specs": [],
+    "flows": [],
+    "globals": []
+  }
+}
